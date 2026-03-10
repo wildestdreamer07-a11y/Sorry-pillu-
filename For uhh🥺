@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Sahil ❤️</title>
+
+<style>
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+padding:50px;
+overflow:hidden;
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:20px;
+max-width:500px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+color:#ff4d6d;
+}
+
+button{
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:12px;
+font-size:16px;
+cursor:pointer;
+}
+
+#yes{
+background:#ff4d6d;
+color:white;
+}
+
+#no{
+background:#ddd;
+}
+
+.heart{
+position:fixed;
+color:red;
+font-size:20px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-800px);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Hey Sahil, my cutie pieeeeeee ❤️</h1>
+
+<p>
+I know you are angry with me right now 🥺  
+But I never wanted to hurt you.
+</p>
+
+<p>
+You are really special to me and I hate when we fight.  
+So I made this little website just to make you smile.
+</p>
+
+<h3>Will you forgive me? ❤️</h3>
+
+<button id="yes" onclick="yes()">Yes 😌</button>
+<button id="no" onmouseover="move()">No 😤</button>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+
+function yes(){
+document.getElementById("message").innerHTML =
+"Yayyy! I knew my Sahil can't stay mad at me for long 😄❤️ Now come talk to me!";
+}
+
+function move(){
+let btn = document.getElementById("no");
+btn.style.position="absolute";
+btn.style.top=Math.random()*500+"px";
+btn.style.left=Math.random()*500+"px";
+}
+
+function hearts(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},5000);
+}
+
+setInterval(hearts,500);
+
+</script>
+
+</body>
+</html>
